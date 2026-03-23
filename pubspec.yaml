@@ -38,6 +38,9 @@ dependencies:
   # Paquete para gestión de estado con ChangeNotifier
   provider: ^6.1.2
 
+  # Paquete para gestión de estado con Riverpod
+  flutter_riverpod: ^2.6.1
+
 dev_dependencies:
   flutter_test:
     sdk: flutter

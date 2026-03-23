@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import '../../core/constants/app_constants.dart';
-import '../../core/theme/app_theme.dart';
-import '../../providers/tarea_provider.dart';
+import '../../status/tarea_provider.dart';
+import '../../routes/app_router.dart';
 import '../../widgets/common/tarea_item.dart';
 
 /// Pantalla principal de la aplicación.
@@ -49,7 +49,23 @@ class _HomeScreenState extends State<HomeScreen> {
     return Consumer<TareaProvider>(
       builder: (context, provider, child) {
         return Scaffold(
-          appBar: AppBar(title: const Text(AppConstants.appName)),
+          appBar: AppBar(
+            // Color morado: identifica la pantalla de Provider
+            backgroundColor: const Color(0xFF6C63FF),
+            title: const Text('${AppConstants.appName} · Provider'),
+            // Botón en la barra superior para ir a la pantalla Riverpod.
+            actions: [
+              TextButton.icon(
+                onPressed: () =>
+                    Navigator.pushNamed(context, AppRouter.homeRiverpod),
+                icon: const Icon(Icons.swap_horiz, color: Colors.white),
+                label: const Text(
+                  'Riverpod',
+                  style: TextStyle(color: Colors.white),
+                ),
+              ),
+            ],
+          ),
           body: Column(
             children: [
               // ── Formulario para agregar tarea ──────────────────────────────
@@ -114,12 +130,13 @@ class _HomeScreenState extends State<HomeScreen> {
     return Container(
       width: double.infinity,
       padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
-      color: AppTheme.primaryColor.withAlpha(20),
+      // Fondo morado suave — identifica visualmente la pantalla Provider
+      color: const Color(0xFF6C63FF).withAlpha(20),
       child: Text(
         texto,
-        style: TextStyle(
+        style: const TextStyle(
           fontWeight: FontWeight.w600,
-          color: AppTheme.primaryColor,
+          color: Color(0xFF6C63FF),
           fontSize: 14,
         ),
       ),
