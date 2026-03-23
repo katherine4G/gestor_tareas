@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import '../../core/constants/app_constants.dart';
-import '../../status/tarea_provider.dart';
+import '../../provider/tarea_provider.dart';
 import '../../routes/app_router.dart';
 import '../../widgets/common/tarea_item.dart';
 

@@ -13,7 +13,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart'
 
 import 'core/constants/app_constants.dart';
 import 'core/theme/app_theme.dart';
-import 'status/tarea_provider.dart';
+import 'provider/tarea_provider.dart';
 import 'routes/app_router.dart';
 
 /// Punto de entrada de la aplicación.

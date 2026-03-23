@@ -6,7 +6,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 // Importamos el provider global que declaramos en tarea_riverpod.dart.
-import '../../status/tarea_riverpod.dart';
+import '../../riverpod/tarea_riverpod.dart';
 
 // TareaItem ya existe y acepta callbacks — funciona con cualquier
 // sistema de estado porque no conoce ni Provider ni Riverpod.
